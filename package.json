@@ -1,0 +1,20 @@
+{
+  "name": "blackalpha-backend-security",
+  "version": "1.0.0",
+  "description": "BlackAlpha Backend Security Middleware",
+  "main": "index.js",
+  "keywords": [
+    "security",
+    "express",
+    "middleware",
+    "api-security",
+    "zero-trust"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "jsonwebtoken": "^9.0.0",
+    "express-rate-limit": "^7.0.0",
+    "helmet": "^7.0.0"
+  }
+}
